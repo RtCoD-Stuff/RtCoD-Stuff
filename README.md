@@ -48,9 +48,7 @@
         <li><b>Интеграция с инфраструктурой</b> сервера под ключ</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/.NET-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-        <img src="https://img.shields.io/badge/WPF-GUI-4B0082?style=flat-square" />
-        <img src="https://img.shields.io/badge/Release-v1.0.0-green?style=flat-square" />
+        <img src="https://img.shields.io/badge/Release-v1.0.1-green?style=flat-square" />
       </p>
     </td>
   </tr>
